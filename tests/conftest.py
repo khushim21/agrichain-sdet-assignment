@@ -1,5 +1,6 @@
 
 import os
+import time
 import pytest
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
@@ -41,7 +42,9 @@ def driver():
 
     yield browser
 
+    time.sleep(3)  # Keep browser open for 3 seconds after each test
+
     try:
-        browser.quit()
+       browser.quit()
     except Exception:
-        pass
+       pass
