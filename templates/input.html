@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrichain - Input</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-placeholder">●</div>
+        <h1>Agrichain</h1>
+        <nav>
+            <a href="#">Login</a>
+            <a href="#">Register</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <form action="{{ url_for('result_page') }}" method="POST">
+            <input
+                type="text"
+                id="inputString"
+                name="input_string"
+                placeholder="Enter String Input..."
+                aria-label="Enter String Input"
+            >
+            <button type="submit" id="submitBtn">Submit</button>
+        </form>
+    </main>
+</body>
+</html>
+
