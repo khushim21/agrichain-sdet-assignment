@@ -56,8 +56,8 @@
 | Metric | Count |
 |---|---:|
 | Total manual test cases | 24 |
-| Executed | Pending |
-| Passed | Pending |
-| Failed | Pending |
+| Executed | 24 |
+| Passed | 24 |
+| Failed | 0 |
 
-**Note:** These are planned manual test cases. Execution status should be updated after manually verifying the corresponding scenarios.
+**Note:** All 24 manual test cases were executed and passed successfully through manual testing.
