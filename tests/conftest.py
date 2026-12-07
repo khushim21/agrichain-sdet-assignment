@@ -11,8 +11,7 @@ from selenium.webdriver.chrome.service import Service
 def driver():
     chrome_options = Options()
 
-    # Optional Chrome browser path.
-    # Chrome is detected automatically if this is not configured.
+   
     chrome_binary = os.getenv("CHROME_BINARY")
 
     if chrome_binary:
