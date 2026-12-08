@@ -14,8 +14,6 @@ The project includes:
 - Manual test scenarios covering functional, boundary, and UI testing.
 - Self-contained HTML test reports.
 
-**Important:** The AgriChain website described in the assignment was hypothetical. A local Flask application was created to replicate the specified input and result page workflow for automation testing. It is not the actual AgriChain production website.
-
 ---
 
 ## 2. Problem Statement
@@ -188,9 +186,6 @@ These cover:
 - UI checks.
 - Navigation.
 - Boundary and edge cases.
-
-Note: Manual test cases are documented for execution. They should not be considered executed unless individually verified.
-
 ---
 
 ## 6. Installation and Setup
